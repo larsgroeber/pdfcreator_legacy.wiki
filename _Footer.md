@@ -1,0 +1,1 @@
+*this is a security risk due to danger of XSS and might be changed in the future!
