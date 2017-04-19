@@ -10,7 +10,7 @@ Templates need to be created using LaTeX. Create the document (for now) in an ex
 
 **`<<` `>>` - Placeholders**: Defines a placeholder for a string or numeric value. It will show up as a simple input field, its value will replace the placeholder. Example: `<< NAME >>`
 
-**`<$` `$>` - Variables**: Defines a variable to be used inside statements. The variable will show up as a single input field, but will not appear inside the document on its own. Example: `<<< HOURS >>>`
+**`<$` `$>` - Variables**: Defines a variable to be used inside statements. The variable will show up as a single input field, but will not appear inside the document on its own. Example: `<$ HOURS $>`
 
 **`<=` `=>` - Expressions**: Defines a expression. These do not show up as placeholders but take values from other placeholders or variables inside the template. Insert values by prefixing them with `$`. Example: `<= $HOURS * 10 =>` will multiply the value of the placeholder (or variable) HOURS by 10. 
 
