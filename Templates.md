@@ -14,14 +14,14 @@ Templates need to be created using LaTeX. Create the document (for now) in an ex
 
 **`<=` `=>` - Expressions**: Defines an expression. These do not show up as placeholders but take values from other placeholders or variables inside the template. Insert values by prefixing them with `$`. Example: `<= $HOURS * 10 =>` will multiply the value of the placeholder (or variable) HOURS by 10. 
 
-For more information about expressions see [Expressions].(https://github.com/Larsg7/pdfcreator/wiki/Templates#expressions)
+For more information about expressions see [Expressions](https://github.com/Larsg7/pdfcreator/wiki/Templates#expressions).
 
 **`<//` `//>` - Comments**: Defines a comment which will be removed before compilation. Example: `<// This is a comment //>`
 
 ### Expressions
 Expressions can be used whenever you want to change input in some way, for example to make sure that a name is written always in uppercase, or if you want to calculate some value taking other inputs into account.
 
-The expressions string (whatever is put between `<=` and `=>`) will be scanned for variables, strings with a `$` prefix. If one is found the string will be replaced by the value for this variable. Then the expression string will be treated as Javascript code and will be executed*. The result of this execution will then replace the original expression string in the document.
+The expressions string (whatever is put between `<=` and `=>`) will be scanned for variables - strings with a `$` prefix. If one is found the string will be replaced by the value of this variable. The expression string will be executed as JavaScript code*. The result of this execution will then replace the original expression string in the document.
 
 Essentially every feature of JS can be used, including simple arithmetic operations (`+ - * /`), using the `Math` library (e.g. `Math.sqrt()`) or using conditional statements (`ìf (condition) { then-do-this }`). Errors will be caught and shown to the user. The code will be executed as `result = eval(code)`.
 
@@ -44,3 +44,5 @@ Examples:
 <// If you want to alert the user do //>
 <= if ($hours < 0) { alert("You can not have negative hours!") } =>
 ```  
+
+*this is a security risk due to danger of XSS and will be replaced by something saver in the future!
