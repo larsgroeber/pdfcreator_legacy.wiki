@@ -21,7 +21,7 @@ For more information about expressions see [Expressions].(https://github.com/Lar
 ### Expressions
 Expressions can be used whenever you want to change input in some way, for example to make sure that a name is written always in uppercase, or if you want to calculate some value taking other inputs into account.
 
-The expressions string (whatever is put between `<=` and `=>`) will be scanned for variables, strings with a `$` prefix. If one is found the string will be replaced by the value for this variable. Then the expression string will be treated as Javascript code and will be executed (this is a security risk due to danger of XSS and might be changed in the future!). The result of this execution will then replace the original expression string in the document.
+The expressions string (whatever is put between `<=` and `=>`) will be scanned for variables, strings with a `$` prefix. If one is found the string will be replaced by the value for this variable. Then the expression string will be treated as Javascript code and will be executed*. The result of this execution will then replace the original expression string in the document.
 
 Essentially every feature of JS can be used, including simple arithmetic operations (`+ - * /`), using the `Math` library (e.g. `Math.sqrt()`) or using conditional statements (`ìf (condition) { then-do-this }`). Errors will be caught and shown to the user. The code will be executed as `result = eval(code)`.
 
