@@ -21,7 +21,7 @@ For more information about expressions see [Expressions](https://github.com/Lars
 ### Expressions
 Expressions can be used whenever you want to change input in some way, for example to make sure that a name is written always in uppercase, or if you want to calculate some value taking other inputs into account.
 
-The expressions string (whatever is put between `<=` and `=>`) will be scanned for variables, strings with a `$` prefix. If one is found the string will be replaced by the value for this variable. Then the expression string will be treated as Javascript code and executed (this is a security risk due to danger of XSS and might be changed in the future). The result of this execution will then replace the original expression string in the document.
+The expressions string (whatever is put between `<=` and `=>`) will be scanned for variables, strings with a `$` prefix. If one is found the string will be replaced by the value for this variable. Then the expression string will be treated as Javascript code and executed (this is a security risk due to danger of XSS and might be changed in the future!). The result of this execution will then replace the original expression string in the document.
 
 Essentially every feature of JS can be used, including simple arithmetic operations (`+ - * /`), using the `Math` library (e.g. `Math.sqrt()`) or using conditional statements (`ìf (condition) { then-do-this }`). Errors will be caught and shown to the user. The code will be executed as `result = eval(code)`.
 
@@ -30,15 +30,17 @@ Examples:
 <$ hours $>
 <= $hours * 40 =>
 
-<// You can also do //>
+<// You can also do (hours will be a separate placeholder though) //>
 << hours >>
 <= $hours * 40 =>
 
 <$ name $>
-<= $name.toUpperCase() =>
+<// We need the quotes here! //>
+<= "$name".toUpperCase() =>
 
 <// This will print today's date //>
 <= new Date() =>
 
 <// If you want to alert the user do //>
+<= if ($hours < 0) { alert("You can not have negative hours!") } =>
 ```  
