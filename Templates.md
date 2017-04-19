@@ -1,0 +1,19 @@
+# Templates
+
+This site explains the usage of the templating engine.
+
+## General
+
+Templates need to be created using LaTeX. Create the document (for now) in an external program and import it. There is no syntax highlighting or verbose error messages available.
+
+## Templating syntax
+
+**`<<` `>>` - Placeholders**: Defines a placeholder for a string or numeric value. It will show up as a simple input field, its value will replace the placeholder. Example: `<< NAME >>`
+
+**`<<<` `>>>` - Variables**: Defines a variable to be used inside statements. The variable will show up as a single input field, but will not appear inside the document on its own. Example: `<<< HOURS >>>`
+
+**`<=` `=>` - Statements**: Defines a statement. These do not show up as placeholders but take values from other placeholders or variables inside the template. Insert values by prefixing them with `$`. Example: `<= $HOURS * 10 =>` will multiply the value of the placeholder (or variable) HOURS by 10. For more information about statements see [[Statements]]
+
+**`<//` `//>` - Comments**: Defines a comment which will be removed before compilation. Example: `<// This is a comment //>`
+
+### Statements
