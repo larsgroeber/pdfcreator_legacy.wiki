@@ -12,7 +12,7 @@ Templates need to be created using LaTeX. Create the document (for now) in an ex
 
 **`<$` `$>` - Variables**: Defines a variable to be used inside statements. The variable will show up as a single input field, but will not appear inside the document on its own. Example: `<<< HOURS >>>`
 
-**`<=` `=>` - Statements**: Defines a statement. These do not show up as placeholders but take values from other placeholders or variables inside the template. Insert values by prefixing them with `$`. Example: `<= $HOURS * 10 =>` will multiply the value of the placeholder (or variable) HOURS by 10. For more information about statements see [[Statements]]
+**`<=` `=>` - Statements**: Defines a statement. These do not show up as placeholders but take values from other placeholders or variables inside the template. Insert values by prefixing them with `$`. Example: `<= $HOURS * 10 =>` will multiply the value of the placeholder (or variable) HOURS by 10. For more information about statements see [Statements](https://github.com/Larsg7/pdfcreator/wiki/Templates#Statements)
 
 **`<//` `//>` - Comments**: Defines a comment which will be removed before compilation. Example: `<// This is a comment //>`
 
