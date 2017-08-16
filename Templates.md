@@ -45,4 +45,4 @@ Examples:
 <= if ($hours < 0) { alert("You can not have negative hours!") } =>
 ```  
 
-*this is a security risk due to danger of XSS and will be replaced by something saver in the future!
+*this is a security risk due to danger of XSS and will be replaced by something safer in the future!
